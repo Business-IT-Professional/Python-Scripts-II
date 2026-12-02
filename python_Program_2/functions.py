@@ -105,3 +105,53 @@ def input_func(input_1=input("Enter your name:"),input_2= int(input("Enter your 
 
 
 input_func()
+
+
+
+
+
+# PRACTISE WORK:
+def school():
+    name = "Ali"
+    return name + " welcome to the school"
+
+func_school = school()
+print(func_school)
+
+
+def numeric(a,b):
+    c= (a+b) *2
+    return c
+regression = numeric(2,4)
+print(regression)
+
+
+def student_database(id, name, rollno, phno):
+    student = f'''your details are as follows from the database:
+                id: {id}
+                name:{name}
+                rollno:{rollno}
+                phno:{phno}''',
+    return student
+
+student_info = student_database(43450233,
+                                "Ali",
+                                345,
+                                +14567849200)
+print(student_info)
+
+
+
+def student_database(id, name, rollno, phno):
+    student = ("your details are as follows from the database:",
+    id,
+    name,
+    rollno,
+    phno,)
+    return student
+
+student_info = student_database(43450233,
+                                "Ali",
+                                345,
+                                +14567849200)
+print(student_info)
