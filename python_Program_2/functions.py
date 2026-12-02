@@ -125,7 +125,6 @@ def numeric(a,b):
 regression = numeric(2,4)
 print(regression)
 
-
 def student_database(id, name, rollno, phno):
     student = f'''your details are as follows from the database:
                 id: {id}
