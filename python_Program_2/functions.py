@@ -131,7 +131,7 @@ def student_database(id, name, rollno, phno):
                 id: {id}
                 name:{name}
                 rollno:{rollno}
-                phno:{phno}''',
+                phNo:{phno}''',
     return student
 
 student_info = student_database(43450233,
